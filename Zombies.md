@@ -41,7 +41,7 @@ WIP
 
 * Terminus
 * Liberty Falls
-* Citadelle des Mort
+* [Citadelle des Mort](https://github.com/ImStef/TheFlimmy/wiki/Citadelle-des-Morts)
 
 ## Advanced Warfare
 
