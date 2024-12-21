@@ -40,7 +40,7 @@ WIP
 ## Black Ops 6
 
 * Terminus
-* Liberty Falls
+* [Liberty Falls](https://github.com/ImStef/TheFlimmy/wiki/Liberty-Falls)
 * [Citadelle des Mort](https://github.com/ImStef/TheFlimmy/wiki/Citadelle-des-Morts)
 
 ## Advanced Warfare
