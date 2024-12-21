@@ -1,6 +1,6 @@
 ## Game Info
 
-Zombies
+[Zombies](https://github.com/ImStef/TheFlimmy/wiki/Zombies)
 
 Destiny Dungeons
 
