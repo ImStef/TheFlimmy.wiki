@@ -42,3 +42,26 @@ WIP
 * Terminus
 * Liberty Falls
 * Citadelle des Mort
+
+## Advanced Warfare
+
+* Outbreak
+* Infection
+* Carrier
+* Descent
+
+## Infinite Warfare
+
+* Zombies in Spaceland
+* Rave in the Redwoods
+* Shaolin Shuffle
+* Attack of the Radioactive Thing
+* The Beast From Beyond
+
+## WWII
+
+* The Final Reich
+* The Darkest Shore
+* The Shadowed Throne
+* The Tortured Path
+* The Frozen Dawn
