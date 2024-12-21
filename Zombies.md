@@ -39,7 +39,7 @@ WIP
 
 ## Black Ops 6
 
-* Terminus
+* [Terminus](https://github.com/ImStef/TheFlimmy/wiki/Terminus)
 * [Liberty Falls](https://github.com/ImStef/TheFlimmy/wiki/Liberty-Falls)
 * [Citadelle des Mort](https://github.com/ImStef/TheFlimmy/wiki/Citadelle-des-Morts)
 
