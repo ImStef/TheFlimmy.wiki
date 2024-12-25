@@ -6,6 +6,4 @@ Destiny Dungeons
 
 Destiny Raids
 
-***
-
-Stef's Gaming Notes
+Puzzle Solutions, Notes & Info
