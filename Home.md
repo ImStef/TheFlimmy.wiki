@@ -6,4 +6,4 @@ Destiny Dungeons
 
 Destiny Raids
 
-Puzzle Solutions, Notes & Info
+[Puzzle Solutions, Notes & Info](https://github.com/ImStef/TheFlimmy/wiki/Puzzle-Solutions,-Notes-&-Info)
