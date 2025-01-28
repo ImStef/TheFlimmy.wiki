@@ -42,6 +42,7 @@ WIP
 * [Terminus](https://github.com/ImStef/TheFlimmy/wiki/Terminus)
 * [Liberty Falls](https://github.com/ImStef/TheFlimmy/wiki/Liberty-Falls)
 * [Citadelle des Mort](https://github.com/ImStef/TheFlimmy/wiki/Citadelle-des-Morts)
+* The Tomb
 
 ## Advanced Warfare
 
