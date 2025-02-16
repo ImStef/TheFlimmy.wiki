@@ -72,18 +72,18 @@ So̷m̴e̴t̴h̵ing we☐t wrong. He▙s smash̶i̴n̸g̷ thing� on h☐� de
 
 **Description:**
 
-Looks almost exactly like the image above, except he wears a tattered cloak over his armor. His face plate his a seam where the mouth would be that looks almost like skeletal teeth. The top and bottom parts of his face plate can slide up and down, revealing a human skull behind them. There is a brain in that skull.
+* Looks almost exactly like the image above, except he wears a tattered cloak over his armor. His face plate his a seam where the mouth would be that looks almost like skeletal teeth. The top and bottom parts of his face plate can slide up and down, revealing a human skull behind them. There is a brain in that skull.
 
-He was monkey pawed into being a rejected experiment, being half Warforged and half human, in a sense.
+* He was monkey pawed into being a rejected experiment, being half Warforged and half human, in a sense.
 
-Popping open his chest plate will reveal a human heart, strung up to the interior of his frame. There is also a maze of tubes inside his chest, that he placed there himself, and a metal covering tucked into the left side of his chest cavity. Living within that covering is a small tufted pygmy squirrel that he saved from dying. He named him Chippy. The covering acts as a home and protection, while the tubes are for Chippy to play in and get exorcise. He says this is so he can keep Chippy "close to his heart". Chippy trusts Wilhelm with his life. Wilhelm keeps a small leather pouch on his hip, full of nuts, grains, and berries.
+* Popping open his chest plate will reveal a human heart, strung up to the interior of his frame. There is also a maze of tubes inside his chest, that he placed there himself, and a metal covering tucked into the left side of his chest cavity. Living within that covering is a small tufted pygmy squirrel that he saved from dying. He named him Chippy. The covering acts as a home and protection, while the tubes are for Chippy to play in and get exorcise. He says this is so he can keep Chippy "close to his heart". Chippy trusts Wilhelm with his life. Wilhelm keeps a small leather pouch on his hip, full of nuts, grains, and berries.
 
-(WIP) Wilhelm has forged a pact with an entity o seek vengeance on his old master, in exchange for feeding the entity. 
+* (WIP) Wilhelm has forged a pact with an entity o seek vengeance on his old master, in exchange for feeding the entity. 
 
-Killing comes second nature to Wilhelm now, despite always being conflicted with his past. He never wanted to hurt anyone, but feared his old master. Nowadays, he's not so sure anymore. Just like his master, people look at and treat him with disgust. An abomination. Nothing more than a soulless husk that they'd be happy to scrap and melt down for other purposes. Wilhelm is struggling with losing hope (wink wink) in humanity.
+* Killing comes second nature to Wilhelm now, despite always being conflicted with his past. He never wanted to hurt anyone, but feared his old master. Nowadays, he's not so sure anymore. Just like his master, people look at and treat him with disgust. An abomination. Nothing more than a soulless husk that they'd be happy to scrap and melt down for other purposes. Wilhelm is struggling with losing hope (wink wink) in humanity.
 
-Though, it's not all bad. He has an affinity for animals and children, as well as the sick and decrepit. The sick can relate to him, see themselves in him. A castaway, looked down on by society. As for children, they always found him amusing. The silly little robot man. On various parts of his frame, you can find crude chalk drawings from children he's met in his travels. He cares for these drawings more than he could ever admit. 
+* Though, it's not all bad. He has an affinity for animals and children, as well as the sick and decrepit. The sick can relate to him, see themselves in him. A castaway, looked down on by society. As for children, they always found him amusing. The silly little robot man. On various parts of his frame, you can find crude chalk drawings from children he's met in his travels. He cares for these drawings more than he could ever admit. 
 
-Despite the seething rage for his situation, Wilhelm has (in his newfound humanity) found a way to seek humor in the macabre. Often popping out his skull, or leaking blood from his mouth or chest in an attempt to scare and prank people. They don't find it funny, but he gets a good chuckle out of it.
+* Despite the seething rage for his situation, Wilhelm has (in his newfound humanity) found a way to seek humor in the macabre. Often popping out his skull, or leaking blood from his mouth or chest in an attempt to scare and prank people. They don't find it funny, but he gets a good chuckle out of it.
 
-Inside his chest cavity is also a heavily scorched stuffed rabbit. He never mentions the rabbit.
+* Inside his chest cavity is also a heavily scorched stuffed rabbit. He never mentions the rabbit.
