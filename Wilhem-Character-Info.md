@@ -89,3 +89,7 @@ So̷m̴e̴t̴h̵ing we☐t wrong. He▙s smash̶i̴n̸g̷ thing� on h☐� de
 * The 3 in his name is how many times he's been born anew. The first time was when Firth had awoken him. The 3rd was when his wish went wrong. He can't remember the 2nd or what could have caused it to happen...
 
 * Inside his chest cavity is also a heavily scorched stuffed rabbit. He never mentions the rabbit.
+
+![chippy](https://github.com/user-attachments/assets/6f3560a9-9452-4496-a46c-ff7da8e6ac04)
+
+* Chippy, colorized
