@@ -76,7 +76,7 @@ So̷m̴e̴t̴h̵ing we☐t wrong. He▙s smash̶i̴n̸g̷ thing� on h☐� de
 
 * He was monkey pawed into being a rejected experiment, being half Warforged and half human, in a sense.
 
-* Popping open his chest plate will reveal a human heart, strung up to the interior of his frame. There is also a maze of tubes inside his chest, that he placed there himself, and a metal covering tucked into the left side of his chest cavity. Living within that covering is a small tufted pygmy squirrel that he saved from dying. He named him Chippy. The covering acts as a home and protection, while the tubes are for Chippy to play in and get exorcise. He says this is so he can keep Chippy "close to his heart". Chippy trusts Wilhelm with his life. Wilhelm keeps a small leather pouch on his hip, full of nuts, grains, and berries.
+* Popping open his chest plate will reveal a human heart, strung up to the interior of his frame. There is also a maze of tubes inside his chest, that he placed there himself, and a metal covering tucked into the left side of his chest cavity. Living within that covering is a small tufted pygmy squirrel that he saved from dying. He named him Chippy. The covering acts as a home and protection, while the tubes are for Chippy to play in and get exercise. He says this is so he can keep Chippy "close to his heart". Chippy trusts Wilhelm with his life. Wilhelm keeps a small leather pouch on his hip, full of nuts, grains, and berries.
 
 * (WIP) Wilhelm has forged a pact with an entity o seek vengeance on his old master, in exchange for feeding the entity. 
 
