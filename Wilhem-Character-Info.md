@@ -86,4 +86,6 @@ So̷m̴e̴t̴h̵ing we☐t wrong. He▙s smash̶i̴n̸g̷ thing� on h☐� de
 
 * Despite the seething rage for his situation, Wilhelm has (in his newfound humanity) found a way to seek humor in the macabre. Often popping out his skull, or leaking blood from his mouth or chest in an attempt to scare and prank people. They don't find it funny, but he gets a good chuckle out of it.
 
+* The 3 in his name is how many times he's been born anew. The first time was when Firth had awoken him. The 3rd was when his wish went wrong. He can't remember the 2nd or what could have caused it to happen...
+
 * Inside his chest cavity is also a heavily scorched stuffed rabbit. He never mentions the rabbit.
