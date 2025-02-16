@@ -93,3 +93,5 @@ So̷m̴e̴t̴h̵ing we☐t wrong. He▙s smash̶i̴n̸g̷ thing� on h☐� de
 ![chippy](https://github.com/user-attachments/assets/6f3560a9-9452-4496-a46c-ff7da8e6ac04)
 
 * Chippy, colorized
+
+* In case I need to work on more later; he's kind of a hodge podge of Frankenstein, Pinocchio, The Tin Man, etc. for inspiration. A creature of circumstance, who just wanted to be a real boy. He has a heart of gold, but does terrible things because that's what he was taught and that's what society expects from him.
