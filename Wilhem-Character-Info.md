@@ -42,7 +42,7 @@ I'm struggling to stay active. I feel as if every gear in my body is breaking, c
 
 **Log Entry 006:**
 
-I was woken up by the sounds of sliding metal and chains rattling. A man's voice in the darkness. He offers me a way out, an escape. He say sit won't be easy and that I may hate some of the choices I make. His voice is so far away - why is it so far away? I can feel his hands on my shoulders, hoisting me up. He's so far away.
+I was woken up by the sounds of sliding metal and chains rattling. A man's voice in the darkness. He offers me a way out, an escape. He says it won't be easy and that I may hate some of the choices I make. His voice is so far away - why is it so far away? I can feel his hands on my shoulders, hoisting me up. He's so far away.
 
 #
 
