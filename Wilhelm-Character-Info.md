@@ -60,7 +60,7 @@ The woman from the other week stares at me through hate filled eyes. Pus leaks o
 
 **Log Entry 107:**
 
-Master has finally agreed to grant me my wish. Honestly, I never thought he would. My wish was simple; could he do the opposite of his experiments? Turn me into a real, breathing human...A smile crept across Master's face. A smile I knew all too well. It's the look he gets when a new idea, a new development in his research sprouts up. What could I possibly have triggered in him to give me such a smile? He's downstairs making the preparations.
+Master came to me and said he has a new plan. A brilliant new idea. A smile crept across his face. A smile I knew all too well.
 
 #
 
@@ -76,22 +76,12 @@ So̷m̴e̴t̴h̵ing we☐t wrong. He▙s smash̶i̴n̸g̷ thing� on h☐� de
 
 * He was monkey pawed into being a rejected experiment, being half Warforged and half human, in a sense.
 
-* Popping open his chest plate will reveal a human heart, strung up to the interior of his frame. There is also a maze of tubes inside his chest, that he placed there himself, and a metal covering tucked into the left side of his chest cavity. Living within that covering is a small tufted pygmy squirrel that he saved from dying. He named him Chippy. The covering acts as a home and protection, while the tubes are for Chippy to play in and get exercise. He says this is so he can keep Chippy "close to his heart". Chippy trusts Wilhelm with his life. Wilhelm keeps a small leather pouch on his hip, full of nuts, grains, and berries.
+* Popping open his chest plate will reveal a human heart, strung up to the interior of his frame. In various other parts of his body are flesh, muscle, tendons, bone. All organic parts of life fused with his metallic frame in seemingly random areas. 
 
-* (WIP) Wilhelm has forged a pact with an entity o seek vengeance on his old master, in exchange for feeding the entity. 
+* Wilhelm has forged a pact with the Raven Queen. She gave him another chance at life, in exchange for sustenance. Being good at kidnapping and killing, he would turn to mercenary work to support himself and her apatite.
 
 * Killing comes second nature to Wilhelm now, despite always being conflicted with his past. He never wanted to hurt anyone, but feared his old master. Nowadays, he's not so sure anymore. Just like his master, people look at and treat him with disgust. An abomination. Nothing more than a soulless husk that they'd be happy to scrap and melt down for other purposes. Wilhelm is struggling with losing hope (wink wink) in humanity.
 
-* Though, it's not all bad. He has an affinity for animals and children, as well as the sick and decrepit. The sick can relate to him, see themselves in him. A castaway, looked down on by society. As for children, they always found him amusing. The silly little robot man. On various parts of his frame, you can find crude chalk drawings from children he's met in his travels. He cares for these drawings more than he could ever admit. 
+* On the inside of his chest plate is the name "Wilhelm" scratched into the metal.
 
-* Despite the seething rage for his situation, Wilhelm has (in his newfound humanity) found a way to seek humor in the macabre. Often popping out his skull, or leaking blood from his mouth or chest in an attempt to scare and prank people. They don't find it funny, but he gets a good chuckle out of it.
-
-* The 3 in his name is how many times he's been born anew. The first time was when Firth had awoken him. The 3rd was when his wish went wrong. He can't remember the 2nd or what could have caused it to happen...
-
-* Inside his chest cavity is also a heavily scorched stuffed rabbit. He never mentions the rabbit.
-
-![chippy](https://github.com/user-attachments/assets/6f3560a9-9452-4496-a46c-ff7da8e6ac04)
-
-* Chippy, colorized
-
-* In case I need to work on more later; he's kind of a hodge podge of Frankenstein, Pinocchio, The Tin Man, etc. for inspiration. A creature of circumstance, who just wanted to be a real boy. He has a heart of gold, but does terrible things because that's what he was taught and that's what society expects from him.
+* The 3 in his name is how many times he's been "born anew". The first time was when Firth had awoken him. The 3rd was after Firth's experiment on him went wrong. He can't remember the 2nd or what could have caused it to happen...
