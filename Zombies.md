@@ -43,6 +43,7 @@ WIP
 * [Liberty Falls](https://github.com/ImStef/TheFlimmy/wiki/Liberty-Falls)
 * [Citadelle des Mort](https://github.com/ImStef/TheFlimmy/wiki/Citadelle-des-Morts)
 * The Tomb
+* Shattered Veil
 
 ## Advanced Warfare
 
