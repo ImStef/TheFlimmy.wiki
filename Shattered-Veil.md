@@ -18,10 +18,12 @@ Weird statue to the right of the mansion entrance
 
 # Main Quest
 
-## Step 1
+## Step 1 - Opening PAP
 Follow the guided markers until you collect the Circuit Board and the Fuse and repair the elevator. Call it twice, then zipline down to Sam. Finally, investigate the PAP machine.
 
-## Step ?
+## Step 2 - Opening the Cellar
+Grab the Sconce from a box in the room just before the elevator, then plug it into the wall to the left of the dinosaur bones. Play Simon Says with the lamps to open the door.
+
 bell quest item:
 
 ### Location 1
@@ -40,6 +42,29 @@ In trophy cabinet to the right of Swat 5.56 wallbuy
 Destroy white salvage crates until an Essence Bomb pops out.
 
 &nbsp;
+
+# Raygun MK-II
+
+## Step 1
+
+Stay in the Mainframe Chamber until a Lab Technician zombie spawns. Kill him and grab the Floppy Disk.
+
+## Step 2
+
+Plug the Floppy Disk into the computer in the East Foyer and it will print out a sheet of paper. Read it and look for one of the following words:
+`WORM` `CRAB` `MOTH` `YETI`
+
+## Step 3
+
+Go to the Nursery and look at the chalkboard. Using the word from the paper, turn each letter into a number based on how many letters are in their respective group. The board changes each game. (IE. using the picture below, and the word WORM, the code is 8588. W, R, and M are in a group with 8 letters, and O is in a group with 5.)
+
+## Step 4
+
+Go to the Service Tunnel and plug the code into the keypad where the imprisoned Doppleghast is. Kill it and grab the Severed Arm it drops.
+
+## Step 5
+
+Go to the Armory and interact with the Raygun MK-II case to unlock it.
 
 # Salvage Crates
 
