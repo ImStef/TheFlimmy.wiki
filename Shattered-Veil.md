@@ -4,7 +4,7 @@ blue crystal in conservatory you can shoot. hit markers
 
 computer above Jugg with orange screen you can interact with once a round. 2nd one in western hallways, next to AEK wallbuy. 3rd one in eastern hallways, in a room near Elemental Pop and gum machine. 4th one to the left of PAP
 
-&nbps;
+&nbsp;
 
 # Main Quest
 
@@ -19,7 +19,7 @@ bell quest item in cabinet across from Swat 5.56 wallbuy
 ## Step ?
 Destroy white salvage crates until an Essence Bomb pops out (might always spawn in the same area?)
 
-&nbps;
+&nbsp;
 
 # Intel
 
@@ -77,7 +77,7 @@ On a computer desk directly across from PAP.
 
 <img src="https://github.com/user-attachments/assets/5994091c-fef0-4659-9f0d-667f76991ea8" width="720">
 
-&nbps;
+&nbsp;
 
 # Salvage Crates
 
