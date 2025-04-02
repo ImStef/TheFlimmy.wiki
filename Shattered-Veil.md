@@ -1,8 +1,3 @@
-|   |   |   |   |
-|:--|:--|:--|:--|
-|Notes|Main Quest|Intel|Free Salvage
-
-
 # Notes
 
 blue crystal in conservatory you can shoot. hit markers
