@@ -1,6 +1,6 @@
 # Notes
 
-blue crystal in conservatory you can shoot. hit markers
+blue crystal in conservatory you can shoot. Another one on side of mansion outside of PhD room. Shooting them gives hit markers
 
 computer above Jugg with orange screen you can interact with once a round. 2nd one in western hallways, next to AEK wallbuy. 3rd one in eastern hallways, in a room near Elemental Pop and gum machine. 4th one to the left of PAP
 
@@ -82,3 +82,23 @@ On a computer desk directly across from PAP.
 # Salvage Crates
 
 Around the map are white crates you can destroy for free salvage.
+
+&nbsp;
+
+# Music Easter Egg
+
+## Location 1
+
+Can't rember, but I saw it
+
+## Location 2
+
+On the machinery behind the elevator.
+
+<img src="https://github.com/user-attachments/assets/ed237a6c-b1b9-4f8a-a08b-67c3ba4521a3" width="480">
+
+## Location 3
+
+In the Service Tunnel, near the armor wallbuy.
+
+<img src="https://github.com/user-attachments/assets/85302964-6255-4b33-b811-313470c727dc" width="480">
