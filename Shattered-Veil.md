@@ -16,6 +16,9 @@ bell quest item in cabinet across from Swat 5.56 wallbuy
 
 <img src="https://github.com/user-attachments/assets/136e695f-8ead-4d00-a7b1-45342746e8e8" width="720">
 
+## Step ?
+Destroy white salvage crates until an Essence Bomb pops out (might always spawn in the same area?)
+
 
 
 # Intel
@@ -62,3 +65,14 @@ In a corner of the Kitchen.
 
 <img src="https://github.com/user-attachments/assets/f17c1bc2-b1cb-454e-b6b3-e0239f7a0cb8" width="720">
 
+## Intel 8
+
+In the Library, at the very top of the stairs leading to the upper floor.
+
+<img src="https://github.com/user-attachments/assets/c192858b-fa01-4441-aa66-a60ebe97ef51" width="720">
+
+## Intel 9
+
+On a computer desk directly across from PAP.
+
+<img src="https://github.com/user-attachments/assets/5994091c-fef0-4659-9f0d-667f76991ea8" width="720">
